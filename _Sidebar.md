@@ -3,4 +3,4 @@
 
 ### Notes
 
-* [Tag Generation](/tags)
+* [Tag Generation](tags)
